@@ -1,0 +1,237 @@
+@import url('./shared/styles/variables.css');
+@import 'tailwindcss';
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+}
+
+body {
+  color: var(--dark-primary);
+  background-color: var(--white);
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+[class*="__container"] {
+  max-width: 75rem;
+  /* 1200/16 */
+  padding-inline: 1rem;
+  margin: 0 auto;
+}
+
+.wrapper {
+  min-height: 100vh;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+}
+
+.wrapper>main {
+  flex-grow: 1;
+}
+
+.medium-white-btn {
+  background-color: #fff;
+  color: var(--dark-primary);
+}
+
+.medium-gray-btn {
+  color: #fff;
+  background-color: rgba(249, 249, 249, 0.15);
+}
+
+.medium-white-btn,
+.medium-secondary-btn, .medium-gray-btn, .medium-primary-btn, .medium-light-grey-btn {
+  white-space: nowrap;
+  padding: 1rem 2rem;
+  font-size: var(--body-medium);
+  cursor: pointer;
+  transition: border-color 0.3s ease-out, scale 0.3s ease-out;
+}
+
+.medium-white-btn:hover {
+  border-color: var(--light-gray);
+  transform: scaleY(1.1);
+}
+
+.medium-white-btn:focus,
+.medium-white-btn:focus-visible,
+.medium-secondary-btn:focus,
+.medium-secondary-btn:focus-visible,
+.medium-gray-btn:focus,
+.medium-gray-btn:focus-visible,
+.medium-primary-btn:focus,
+.medium-primary-btn:focus-visible, .medium-light-grey-btn:focus, .medium-light-grey-btn:focus-visible {
+  outline: 2px auto var(--primary);
+}
+
+.medium-white-btn:disabled,
+.medium-secondary-btn:disabled,
+.medium-gray-btn:disabled,
+.medium-primary-btn:disabled {
+  opacity: 50%;
+  cursor: not-allowed;
+}
+
+.medium-secondary-btn {
+  background-color: var(--light-gray);
+}
+
+.medium-primary-btn {
+  background-color: var(--dark-primary);
+  color: #fff;
+}
+
+.medium-light-grey-btn {
+  background-color: var(--light-gray);
+  color: var(--dark-primary);
+}
+
+.medium-secondary-btn:hover {
+  border-color: var(--border-gray);
+  transform: scaleY(1.1);
+}
+
+.medium-gray-btn:hover {
+  border-color: rgba(249, 249, 249, 0.3);
+  transform: scaleY(1.1);
+}
+
+.medium-primary-btn:hover {
+  border-color: rgba(30, 25, 62, 1);
+  transform: scaleY(1.1);
+}
+
+.medium-light-grey-btn:hover {
+  border-color: var(--border-gray);
+  transform: scaleY(1.1);
+}
+
+.display-none {
+  display: none;
+}
+
+.display-visible {
+  display: inline-block;
+}
+
+.signup__wrapper {
+  display: flex;
+}
+
+.signup__input_dark {
+  background-color: var(--bg-input-dark);
+}
+
+.signup__input_light {
+  background-color: var(--light-gray);
+}
+
+.signup__input_dark, .signup__input_light {
+  min-width: 8.125rem; /* 130/16 */
+  padding: 1rem;
+}
+
+@media (min-width: 768px) {
+  .signup__input_dark, .signup__input_light {
+    min-width: 22.125rem;
+  }
+}
+
+.signup__input_dark::placeholder {
+  color: #fff;
+}
+
+.signup__input_light::placeholder {
+  color: var(--dark-primary);
+  opacity: 0.2;
+}
+
+.bg-product-hero {
+  background-image: url('assets/bg-product.jpg');
+  background-position: center;
+  
+}
+
+.checkbox__input:focus-visible + .checkbox__label {
+	outline: 1px solid var(--primary);
+}
+
+.checkbox__input:checked + .checkbox__label::before {
+	background: url('assets/check.svg') 0 0 / 100% no-repeat;
+}
+
+
+/* a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+
+  button {
+    background-color: #f9f9f9;
+  }
+} */

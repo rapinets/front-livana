@@ -1,0 +1,25 @@
+:root {
+  --dark-primary: rgba(42, 37, 75, 1);
+  --primary: rgba(78, 77, 147, 1);
+  --light-gray: rgba(249, 249, 249, 1);
+  --border-gray: rgba(235, 232, 244, 1);
+  --bg-input-dark: rgba(255, 255, 255, 0.15);
+  --border-dark: rgba(202, 198, 218, 1);
+  
+  --gray-1: #8E8E93;
+  --gray-2: #4F4F4F;
+  --gray-3: #D1D1D6;
+  --gray-5: #E0E0E0;
+  --green-1: #27AE60;
+  --blue-1: #2F80ED;
+
+  --headline-one: 2.25rem;
+  --headline-two: 2rem;
+  --headline-three: 1.5rem;
+  --headline-four: 1.25rem;
+  --headline-five: 1rem;
+  --headline-six: 0.875rem;
+  --body-small: 0.875rem;
+  --body-medium: 1rem;
+  --body-large: 1.125rem;
+}
